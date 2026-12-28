@@ -49,7 +49,7 @@ flowchart LR
 **Chuẩn bị** Node.js 24, PowerShell và Neo4j Desktop có sẵn Neo4j `2026.09.0` cùng Java 21 trong cache. Để nạp đủ dữ liệu, đặt bộ bảy tệp CSV của đồ án vào thư mục `CSV/` ở gốc repo. Bộ CSV gốc được giữ bên ngoài repo công khai.
 
 ```powershell
-git clone https://github.com/HoaiNam2k5/CourseGraph.git
+git clone https://github.com/CuongNguyen10/CourseGraph.git
 cd CourseGraph
 npm ci
 npm run setup:env
